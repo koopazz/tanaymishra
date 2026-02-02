@@ -10,6 +10,15 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: 'done-for-you-claude-code-setup',
+    title: 'Done For You Claude Code Setup',
+    date: 'February 2, 2026',
+    excerpt: 'Skip the frustration. Get Claude Code, Clawdbot, Moltbot, or OpenClaw professionally installed and configured on your machine in 24-48 hours. $500 flat rate.',
+    featured: true,
+    url: '/done-for-you-claude-code-setup',
+    content: '', // Content is on the standalone page
+  },
+  {
     slug: 'claude-code-for-gtm-engineers',
     title: 'Claude Code for GTM Engineers',
     date: 'January 20, 2026',

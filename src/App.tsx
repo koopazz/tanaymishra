@@ -6,6 +6,7 @@ import Article from './pages/Article'
 import References from './pages/References'
 import Contact from './pages/Contact'
 import ClaudeCodeForGTMEngineers from './pages/ClaudeCodeForGTMEngineers'
+import DoneForYouClaudeCodeSetup from './pages/DoneForYouClaudeCodeSetup'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="references" element={<References />} />
         <Route path="contact" element={<Contact />} />
         <Route path="claude-code-for-gtm-engineers" element={<ClaudeCodeForGTMEngineers />} />
+        <Route path="done-for-you-claude-code-setup" element={<DoneForYouClaudeCodeSetup />} />
       </Route>
     </Routes>
   )
