@@ -5,7 +5,7 @@ import SignupModal from '../components/SignupModal'
 const courseFAQs = [
   {
     question: 'Do I need to know how to code?',
-    answer: "No. This course is specifically designed for non-technical professionals. If you can build a VLOOKUP, you can do this.",
+    answer: "No. This course is specifically designed for non-technical professionals. If you use SaaS tools everyday at work, you can do this.",
   },
   {
     question: 'Do I need a Claude subscription?',
