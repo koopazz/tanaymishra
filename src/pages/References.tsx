@@ -15,7 +15,7 @@ export default function References() {
       {
         '@type': 'WebPage',
         name: 'Client Testimonials - AI Automation Consultant',
-        description: 'Client testimonials and references for Tanay Mishra, Clay expert and Lindy AI certified partner.',
+        description: 'Client testimonials for Tanay Mishra, AI Agents Consultant specializing in Claude Code, OpenClaw, and Clay.',
         url: 'https://tanaymishra.com/references',
       },
     ],
@@ -26,8 +26,8 @@ export default function References() {
       <SEO
         canonicalUrl="/references"
         title="Client Testimonials | Clay & AI Automation Results"
-        description="Read testimonials from clients who have worked with Tanay Mishra on Clay automation, Lindy AI implementation, and business process automation. Real results from real businesses."
-        keywords="Clay consultant testimonials, AI automation reviews, Lindy AI partner reviews, business automation results, client testimonials, automation consultant reviews"
+        description="Read testimonials from clients who have worked with Tanay Mishra on Claude Code training, OpenClaw implementation, and Clay automation. Real results from real businesses."
+        keywords="AI agents consultant testimonials, Claude Code training reviews, OpenClaw reviews, Clay consultant testimonials, business automation results, client testimonials"
         structuredData={structuredData}
       />
       <h1 className="text-4xl md:text-5xl lg:text-6xl mb-8">Client References & Testimonials</h1>

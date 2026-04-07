@@ -5,10 +5,6 @@ import type { ReactNode } from 'react'
 
 // SEO metadata for each article
 const articleSEO: Record<string, { description: string; keywords: string }> = {
-  'top-rated-lindy-certified-partner-for-hire': {
-    description: 'Looking for a Lindy AI certified partner? Hire a top-rated Lindy AI expert for AI agent implementation, workflow automation, and business process optimization. Prices start from $1000.',
-    keywords: 'Lindy AI partner, Lindy AI certified partner, hire Lindy AI expert, Lindy AI consultant, Lindy AI implementation, AI agent developer, Lindy AI pricing, Lindy automation expert',
-  },
   '5-most-effective-automations-for-online-businesses': {
     description: 'Discover the 5 most effective AI automations for online businesses: customer support automation, email classification, meeting summaries, document extraction, and operations automation.',
     keywords: 'business automation, AI automation for business, customer support automation, email automation AI, meeting transcription AI, document automation, operations automation, save time with AI',
@@ -144,13 +140,13 @@ export default function Article() {
           canonicalUrl={`/articles/${slug}`}
           title={article.title}
           description={seoData?.description || article.excerpt}
-          keywords={seoData?.keywords || 'AI automation, business automation, Clay, Lindy AI'}
+          keywords={seoData?.keywords || 'AI automation, business automation, Claude Code, OpenClaw, Clay'}
           ogType="article"
           article={{
             publishedTime: parseDate(article.date),
             author: 'Tanay Mishra',
             section: 'AI Automation',
-            tags: ['AI Automation', 'Clay', 'Lindy AI', 'Business Automation'],
+            tags: ['AI Automation', 'Claude Code', 'OpenClaw', 'Clay'],
           }}
           structuredData={structuredData}
         />

@@ -12,8 +12,8 @@ export default function Articles() {
       ]),
       {
         '@type': 'CollectionPage',
-        name: 'AI Automation & Clay Articles',
-        description: 'Expert guides on Clay automation, Lindy AI agents, business process automation, and AI-powered sales strategies.',
+        name: 'AI Agents & Automation Articles',
+        description: 'Expert guides on Claude Code, OpenClaw AI agents, Clay automation, and AI-powered business strategies.',
         url: 'https://tanaymishra.com/articles',
       },
     ],
@@ -23,12 +23,12 @@ export default function Articles() {
     <div className="max-w-4xl mx-auto">
       <SEO
         canonicalUrl="/articles"
-        title="AI Automation Articles | Clay Guides & Lindy AI Tips"
-        description="Expert articles on Clay automation, Lindy AI agent implementation, business process automation, and AI-powered sales strategies. Learn how to automate your business with AI agents."
-        keywords="Clay automation guide, Lindy AI tutorial, AI agents for business, automation tips, Clay expert advice, AI automation articles, business automation guides, outbound sales automation"
+        title="AI Automation Articles | Claude Code & OpenClaw Guides"
+        description="Expert articles on Claude Code training, OpenClaw AI agents, Clay automation, and AI-powered business strategies. Learn how to automate your business with AI agents."
+        keywords="Claude Code guide, OpenClaw tutorial, AI agents for business, automation tips, Clay expert advice, AI automation articles, business automation guides, outbound sales automation"
         structuredData={structuredData}
       />
-      <h1 className="text-4xl md:text-5xl lg:text-6xl mb-12">Articles on AI Automation & Clay</h1>
+      <h1 className="text-4xl md:text-5xl lg:text-6xl mb-12">Articles on AI Agents & Automation</h1>
 
       <div className="space-y-1">
         {/* Timeline gradient cap */}

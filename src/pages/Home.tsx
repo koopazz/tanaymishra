@@ -5,43 +5,43 @@ import SEO, { generatePersonSchema, generateFAQSchema, generateServiceSchema } f
 // FAQ data for GEO optimization - answers questions LLMs might ask
 const homeFAQs = [
   {
-    question: 'What is a Clay consultant and what do they do?',
-    answer: 'A Clay consultant is an expert who helps businesses automate their outbound sales and lead generation using Clay, a powerful data enrichment and workflow automation platform. Clay consultants like Tanay Mishra help companies build automated prospecting workflows, enrich lead data from multiple sources, and create personalized outreach at scale. This typically results in 50-90% reduction in manual sales operations work.',
+    question: 'What is an AI Agents Consultant?',
+    answer: 'An AI Agents Consultant helps businesses adopt and implement AI agent tools like Claude Code and OpenClaw. This includes training teams to use these tools effectively, building custom AI agent workflows, and identifying where AI agents can replace manual work. Tanay Mishra specializes in hands-on training workshops and consulting engagements that get teams productive with AI agents fast.',
   },
   {
-    question: 'What is Lindy AI and how can a Lindy AI partner help my business?',
-    answer: 'Lindy AI is an AI agent platform that allows businesses to create autonomous AI assistants that can handle complex tasks like customer support, scheduling, lead qualification, and more. A Lindy AI certified partner like Tanay Mishra can design, build, and implement custom AI agents tailored to your business needs, helping you automate repetitive tasks and cut manual workloads by up to 90%.',
+    question: 'What is Claude Code and why should my team learn it?',
+    answer: 'Claude Code is Anthropic\'s powerful CLI agent that can read and write files, execute commands, search codebases, and connect to external tools. It\'s rapidly becoming essential for GTM engineers, RevOps teams, and developers who want to automate complex workflows. Tanay Mishra offers Claude Code training workshops — from beginner to advanced — that teach teams how to leverage Claude Code for real business tasks.',
   },
   {
-    question: 'What are AI agents and how do they help businesses?',
-    answer: 'AI agents are autonomous software programs powered by artificial intelligence that can perform tasks, make decisions, and interact with systems on behalf of humans. Unlike simple chatbots, AI agents can handle complex multi-step workflows, learn from interactions, and integrate with your existing business tools. Businesses use AI agents to automate customer support, sales qualification, scheduling, data entry, and operations tasks.',
+    question: 'What is OpenClaw and how does it work?',
+    answer: 'OpenClaw is an open-source AI agent platform with 247K+ GitHub stars and 100+ built-in skills. It lets you build autonomous AI agents that run locally, connect to your tools, and handle multi-step business workflows without constant human intervention. Tanay Mishra helps businesses implement OpenClaw agents tailored to their specific automation needs.',
   },
   {
-    question: 'How much does Lindy AI agent automation consulting cost?',
-    answer: 'Lindy AI automation consulting typically starts from $5,000 onwards per project, depending on complexity. This includes workflow design, manual process automation, and integration with your existing CRM and sales tools. Most Lindy automation build projects have a turnaround time of 1-2 weeks.',
+    question: 'What is Clay and how does it help with outbound sales?',
+    answer: 'Clay is a powerful data enrichment and workflow automation platform for outbound sales. It helps you find prospects, enrich lead data from 75+ sources, and create personalized outreach at scale. As a Clay expert, Tanay Mishra helps companies build automated prospecting workflows that typically result in 50-90% reduction in manual sales operations work.',
   },
   {
-    question: 'What is the difference between Clay and Lindy AI?',
-    answer: 'Clay is primarily focused on data enrichment and outbound sales automation - it helps you find, enrich, and reach out to prospects at scale. Lindy AI is an AI agent platform that creates autonomous assistants capable of handling conversational tasks, scheduling, and complex workflows. Many businesses use both: Clay for prospecting and lead generation, and Lindy AI for customer interactions and internal automation.',
+    question: 'How much does AI agent consulting and training cost?',
+    answer: 'Training workshops are priced per session and can be customized for individuals or teams. Consulting and implementation projects are priced based on scope and complexity. Contact Tanay Mishra for a free consultation to discuss your specific needs and get a quote.',
   },
 ]
 
 const services = [
   {
+    name: 'Claude Code Training & Consulting',
+    description: 'Train individuals and teams on Claude Code — from beginner to advanced. Hands-on workshops, implementation guidance, and ongoing coaching to make your team productive with AI-powered development.',
+  },
+  {
+    name: 'OpenClaw Agent Development',
+    description: 'Build autonomous AI agents with OpenClaw. Leverage 100+ built-in skills, open-source flexibility, and local deployment to automate complex business workflows.',
+  },
+  {
     name: 'Clay Automation & Outbound Sales',
     description: 'Expert Clay implementation for automated outbound sales, data enrichment, lead scoring, and revenue operations optimization. Build scalable prospecting workflows that run 24/7.',
   },
   {
-    name: 'Lindy AI Agent Implementation',
-    description: 'Certified Lindy AI partner services for building custom AI agents. Automate customer support, lead qualification, scheduling, and complex business workflows with intelligent AI assistants.',
-  },
-  {
-    name: 'AI Agent Strategy & Development',
-    description: 'End-to-end AI agent implementation consulting. Identify automation opportunities, design AI-powered workflows, and deploy autonomous agents that cut manual work by up to 90%.',
-  },
-  {
-    name: 'Business Process Automation',
-    description: 'Comprehensive workflow automation using Zapier, Make, n8n, and custom integrations. Eliminate repetitive tasks and connect your business tools into seamless automated systems.',
+    name: 'AI Agent Strategy & Implementation',
+    description: 'End-to-end AI agent strategy consulting. Identify automation opportunities, select the right tools (Claude Code, OpenClaw, Clay), and deploy agents that cut manual work by up to 90%.',
   },
 ]
 
@@ -59,19 +59,19 @@ export default function Home() {
     <div className="max-w-4xl mx-auto">
       <SEO
         canonicalUrl="/"
-        title="Clay Expert & Lindy AI Certified Partner | AI Automation Consultant"
-        description="Hire a certified Clay expert and Lindy AI partner for AI agent implementation, outbound sales automation, and business process optimization. Helping businesses save 50-90% time with intelligent AI agents and workflow automation. Based in Bali, working globally."
-        keywords="Clay consultant, Clay expert, Clay coach, Clay automation, hire Clay expert, Lindy AI, Lindy AI partner, Lindy AI certified partner, hire Lindy AI expert, AI agents, AI agent implementation, AI automation consultant, business automation, workflow automation, outbound sales automation, revenue operations, sales automation, lead generation automation"
+        title="AI Agents Consultant | Claude Code & OpenClaw Expert"
+        description="Hire an AI Agents Consultant for Claude Code training, OpenClaw implementation, Clay automation, and business process optimization. Helping businesses save 50-90% time with intelligent AI agents and workflow automation. Based in Bali, working globally."
+        keywords="AI agents consultant, Claude Code, Claude Code training, Claude Code consultant, OpenClaw, OpenClaw AI agents, Clay consultant, Clay expert, Clay automation, AI automation consultant, business automation, workflow automation, AI agent implementation, outbound sales automation"
         structuredData={structuredData}
       />
 
       {/* Hero section */}
       <section className="mb-16">
         <h1 className="text-3xl md:text-4xl lg:text-5xl mb-6 leading-tight">
-          Clay Expert & Lindy AI Partner for AI Automation
+          AI Agents Consultant
         </h1>
         <p className="text-base md:text-lg leading-relaxed">
-          I'm an AI automation consultant who helps businesses save time, grow sales & become more productive using Clay, Lindy AI, and intelligent automation systems.
+          I'm an AI Agents Consultant who helps businesses and teams adopt Claude Code, OpenClaw, and Clay to automate workflows, cut manual work, and become radically more productive.
         </p>
         <p className="text-base md:text-lg leading-relaxed mt-4">
           If you're looking to make your business faster, easier, more fun and more profitable, we should talk.
@@ -89,8 +89,12 @@ export default function Home() {
         </p>
         <div className="space-y-4 text-base">
           <div className="border-l-2 border-black pl-4">
-            <strong>AI Agent Implementation</strong>
-            <p className="text-muted mt-1">Cut manual workloads by up to 90%. Reassign thousands of hours from employees to AI agents. Lindy AI certified implementation & strategy.</p>
+            <strong>Claude Code Training & Consulting</strong>
+            <p className="text-muted mt-1">Train teams on Claude Code — workshops, hands-on implementation, and ongoing coaching from beginner to advanced.</p>
+          </div>
+          <div className="border-l-2 border-black pl-4">
+            <strong>OpenClaw Agent Development</strong>
+            <p className="text-muted mt-1">Build autonomous AI agents with OpenClaw. 100+ built-in skills, open-source, runs locally. Custom agents for your business workflows.</p>
           </div>
           <div className="border-l-2 border-black pl-4">
             <strong>Clay Automation & Outbound</strong>
@@ -99,10 +103,6 @@ export default function Home() {
           <div className="border-l-2 border-black pl-4">
             <strong>Business Process Automation</strong>
             <p className="text-muted mt-1">Identify bottlenecks & inefficiencies. Design custom automation workflows, integrate tools & systems seamlessly, and eliminate repetitive tasks that drain productivity.</p>
-          </div>
-          <div className="border-l-2 border-black pl-4">
-            <strong>Chatbot Marketing</strong>
-            <p className="text-muted mt-1">Build high-converting Instagram and Facebook chatbot funnels. ManyChat automation, automated lead qualification, and 24/7 customer engagement.</p>
           </div>
         </div>
       </section>
@@ -160,17 +160,21 @@ export default function Home() {
         <h2 className="text-2xl md:text-3xl mb-6">Certifications & Expertise</h2>
         <ul className="space-y-2 text-base">
           <li>
+            <a href="/claude-code-for-gtm-engineers" className="link">
+              Claude Code Expert & Trainer
+            </a>
+          </li>
+          <li>
+            <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer" className="link">
+              OpenClaw Implementation Specialist
+            </a>
+          </li>
+          <li>
             <a href="https://claybootcamp.com/" target="_blank" rel="noopener noreferrer" className="link">
               Clay Expert, Operator & Coach
             </a>
           </li>
-          <li>
-            <a href="https://lindy.ai" target="_blank" rel="noopener noreferrer" className="link">
-              Lindy AI Certified Partner
-            </a>
-          </li>
           <li>Business Automation Strategist</li>
-          <li>Infusionsoft/Keap Specialist</li>
           <li>ManyChat Chatbot Marketing Expert</li>
         </ul>
       </section>
@@ -202,9 +206,9 @@ export default function Home() {
 
       {/* CTA */}
       <section className="bg-highlight border border-black p-6 md:p-8 mb-16">
-        <h2 className="text-2xl md:text-3xl mb-4">Ready to Automate with Clay & AI Agents?</h2>
+        <h2 className="text-2xl md:text-3xl mb-4">Ready to Automate with Claude Code & AI Agents?</h2>
         <p className="mb-4">
-          Making business faster, easier, more fun and more profitable by leveraging Clay automation, Lindy AI agents & intelligent workflow systems.
+          Making business faster, easier, more fun and more profitable by leveraging Claude Code, OpenClaw, Clay & intelligent workflow systems.
         </p>
         <p className="mb-6">
           If you're drowning in manual work, spending hours on repetitive tasks, or know your business could run smoother — let's talk.

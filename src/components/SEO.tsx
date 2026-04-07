@@ -18,9 +18,9 @@ interface SEOProps {
 }
 
 const BASE_URL = 'https://tanaymishra.com'
-const DEFAULT_TITLE = 'Tanay Mishra - Clay Expert & Lindy AI Certified Partner | AI Automation Consultant'
-const DEFAULT_DESCRIPTION = 'Hire a certified Clay expert and Lindy AI partner for AI agent implementation, business automation, and outbound sales automation. Helping businesses save 50-90% time with intelligent AI agents and workflow automation.'
-const DEFAULT_KEYWORDS = 'Clay consultant, Clay expert, Clay coach, Clay automation, Lindy AI, Lindy AI partner, Lindy AI certified, AI agents, AI automation consultant, business automation, workflow automation, AI agent implementation, outbound automation, sales automation, revenue operations, chatbot marketing, ManyChat expert'
+const DEFAULT_TITLE = 'Tanay Mishra - AI Agents Consultant | Claude Code & OpenClaw Expert'
+const DEFAULT_DESCRIPTION = 'Hire an AI Agents Consultant for Claude Code training, OpenClaw implementation, Clay automation, and business process optimization. Helping businesses save 50-90% time with intelligent AI agents and workflow automation.'
+const DEFAULT_KEYWORDS = 'AI agents consultant, Claude Code, Claude Code training, Claude Code consultant, OpenClaw, OpenClaw AI agents, Clay consultant, Clay expert, Clay automation, AI automation consultant, business automation, workflow automation, AI agent implementation, outbound sales automation'
 const DEFAULT_IMAGE = `${BASE_URL}/og-image.png`
 
 export default function SEO({
@@ -136,15 +136,17 @@ export const generatePersonSchema = () => ({
   '@type': 'Person',
   name: 'Tanay Mishra',
   url: BASE_URL,
-  jobTitle: 'AI & Automation Consultant',
-  description: 'Clay expert, Lindy AI certified partner, and AI automation consultant helping businesses implement AI agents, automate outbound sales with Clay, and optimize business processes.',
+  jobTitle: 'AI Agents Consultant',
+  description: 'AI Agents Consultant specializing in Claude Code training, OpenClaw implementation, and Clay automation. Helping businesses adopt AI agents to automate workflows and cut manual work.',
   image: `${BASE_URL}/tanay-mishra.jpg`,
   knowsAbout: [
+    'Claude Code',
+    'Claude Code Training',
+    'OpenClaw',
+    'OpenClaw AI Agents',
     'Clay Automation',
     'Clay Data Enrichment',
     'Clay Outbound Sales',
-    'Lindy AI',
-    'Lindy AI Agents',
     'AI Agent Implementation',
     'Business Process Automation',
     'Workflow Automation',
@@ -160,14 +162,20 @@ export const generatePersonSchema = () => ({
     {
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'certification',
-      name: 'Clay Expert & Coach',
-      description: 'Certified Clay automation expert specializing in outbound sales automation, data enrichment, and go-to-market workflows',
+      name: 'Claude Code Expert & Trainer',
+      description: 'Claude Code training and implementation specialist helping teams adopt AI-powered development workflows',
     },
     {
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'certification',
-      name: 'Lindy AI Certified Service Partner',
-      description: 'Official Lindy AI certified partner for AI agent implementation and workflow automation',
+      name: 'OpenClaw Implementation Specialist',
+      description: 'OpenClaw AI agent development and deployment specialist',
+    },
+    {
+      '@type': 'EducationalOccupationalCredential',
+      credentialCategory: 'certification',
+      name: 'Clay Expert & Coach',
+      description: 'Certified Clay automation expert specializing in outbound sales automation, data enrichment, and go-to-market workflows',
     },
   ],
   address: {
@@ -184,16 +192,24 @@ export const generatePersonSchema = () => ({
       '@type': 'Offer',
       itemOffered: {
         '@type': 'Service',
-        name: 'Clay Automation & Outbound Sales',
-        description: 'Expert Clay implementation for automated outbound sales, data enrichment, and revenue operations optimization',
+        name: 'Claude Code Training & Consulting',
+        description: 'Train teams on Claude Code with workshops and hands-on implementation for AI-powered development',
       },
     },
     {
       '@type': 'Offer',
       itemOffered: {
         '@type': 'Service',
-        name: 'Lindy AI Agent Implementation',
-        description: 'Certified Lindy AI partner services for building custom AI agents that automate business workflows',
+        name: 'OpenClaw Agent Development',
+        description: 'Build autonomous AI agents with OpenClaw, leveraging 100+ built-in skills for business automation',
+      },
+    },
+    {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'Service',
+        name: 'Clay Automation & Outbound Sales',
+        description: 'Expert Clay implementation for automated outbound sales, data enrichment, and revenue operations optimization',
       },
     },
     {

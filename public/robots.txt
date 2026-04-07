@@ -1,5 +1,5 @@
 # Robots.txt for tanaymishra.com
-# AI & Automation Consultant - Clay Expert, Lindy AI Partner, AI Agents
+# AI Agents Consultant - Claude Code, OpenClaw, Clay Expert
 
 User-agent: *
 Allow: /
