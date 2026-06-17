@@ -8,7 +8,7 @@ export default function Layout() {
           <Link to="/" className="text-2xl md:text-3xl font-serif hover:opacity-70 transition-opacity">
             Tanay Mishra
           </Link>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <NavLink
               to="/"
               end
@@ -17,6 +17,14 @@ export default function Layout() {
               }
             >
               Home
+            </NavLink>
+            <NavLink
+              to="/build-in-public"
+              className={({ isActive }) =>
+                isActive ? 'nav-link-active' : 'nav-link'
+              }
+            >
+              Build in Public
             </NavLink>
             <NavLink
               to="/articles"
@@ -53,7 +61,23 @@ export default function Layout() {
       <footer className="p-4 md:p-8 lg:p-12 mt-auto">
         <div className="max-w-4xl mx-auto border-t border-black pt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-sm text-muted">
           <span className="font-serif text-foreground">Tanay Mishra</span>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href="https://thenewgtmengineer.substack.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground transition-colors"
+            >
+              Newsletter
+            </a>
+            <a
+              href="https://github.com/Clay-Bootcamp/gtme-goldmine"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground transition-colors"
+            >
+              GitHub
+            </a>
             <a
               href="https://www.linkedin.com/in/tanay-mishra-ai-automation/"
               target="_blank"

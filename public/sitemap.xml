@@ -8,6 +8,22 @@
     <priority>1.0</priority>
   </url>
 
+  <!-- Build in Public - GTM Engineering Projects with Claude Code -->
+  <url>
+    <loc>https://tanaymishra.com/build-in-public</loc>
+    <lastmod>2026-06-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Claude Code for GTM Engineers - Free Course -->
+  <url>
+    <loc>https://tanaymishra.com/claude-code-for-gtm-engineers</loc>
+    <lastmod>2026-06-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Articles Index - AI Automation & Business Process Guides -->
   <url>
     <loc>https://tanaymishra.com/articles</loc>

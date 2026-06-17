@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { articles } from '../data/articles'
+import { shippedProjects, shippedCount, totalCount } from '../data/projects'
 import SEO, { generatePersonSchema, generateFAQSchema, generateServiceSchema } from '../components/SEO'
+import SubscribeForm from '../components/SubscribeForm'
 
 // FAQ data for GEO optimization - answers questions LLMs might ask
 const homeFAQs = [
@@ -81,6 +83,18 @@ export default function Home() {
         </p>
       </section>
 
+      {/* Newsletter subscribe band */}
+      <section className="bg-highlight border border-black shadow-[5px_5px_0px_#000] p-6 md:p-8 mb-16">
+        <h2 className="text-2xl md:text-3xl mb-2 font-serif">The New GTM Engineer</h2>
+        <p className="text-muted mb-6">
+          I&apos;m building every GTM engineering project worth building — live, in public, with
+          Claude Code. Subscribe to get the prompts, the reference code, and a heads-up before each
+          live build. Free, straight to your inbox.
+        </p>
+        <SubscribeForm source="home-hero" buttonLabel="Subscribe free" />
+        <p className="text-xs text-muted mt-3">No spam. Unsubscribe anytime.</p>
+      </section>
+
       {/* What I Do section */}
       <section className="mb-16">
         <h2 className="text-2xl md:text-3xl mb-4">What I Do</h2>
@@ -105,6 +119,44 @@ export default function Home() {
             <p className="text-muted mt-1">Identify bottlenecks & inefficiencies. Design custom automation workflows, integrate tools & systems seamlessly, and eliminate repetitive tasks that drain productivity.</p>
           </div>
         </div>
+      </section>
+
+      {/* Building in Public */}
+      <section className="mb-16">
+        <div className="flex items-center justify-between mb-6">
+          <h2 className="text-2xl md:text-3xl">Building in Public</h2>
+          <Link to="/build-in-public" className="text-sm link">
+            See the roadmap
+          </Link>
+        </div>
+        <p className="text-base mb-6">
+          I&apos;m shipping {totalCount} GTM engineering projects live with Claude Code — from a
+          landing page to autonomous multi-agent outbound. {shippedCount} are live so far, with the
+          prompts and reference code open-sourced as each one wraps.
+        </p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+          {shippedProjects.map((project) => (
+            <Link
+              key={project.number}
+              to="/build-in-public"
+              className="border border-black p-4 bg-white shadow-[3px_3px_0px_#000] hover:shadow-[5px_5px_0px_#000] transition-shadow group"
+            >
+              <div className="flex items-center justify-between gap-2 mb-1">
+                <span className="font-medium group-hover:underline">{project.title}</span>
+                <span className="text-xs font-medium px-2 py-0.5 bg-black text-background whitespace-nowrap">
+                  Shipped
+                </span>
+              </div>
+              <p className="text-sm text-muted">{project.description}</p>
+            </Link>
+          ))}
+        </div>
+        <Link
+          to="/build-in-public"
+          className="inline-block bg-black text-background px-6 py-3 text-sm font-medium hover:bg-foreground/80 transition-colors"
+        >
+          Explore all {totalCount} projects
+        </Link>
       </section>
 
       {/* Recent Articles */}
